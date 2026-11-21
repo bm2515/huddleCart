@@ -2,6 +2,17 @@
 
 One grocery order for the whole building. Neighbors join a pod, ask the HuddleCart agent for groceries in the pod chat, tap Add on product cards, and the leader places one order.
 
+### 🛒 Try it live: **[huddlecart.vercel.app](https://huddlecart.vercel.app)**
+
+<p align="center">
+  <img src="docs/screenshots/home.png" alt="Home: events and open pods" width="19%">
+  <img src="docs/screenshots/pod.png" alt="Pod chat with the grocery agent" width="19%">
+  <img src="docs/screenshots/community.png" alt="Community events" width="19%">
+  <img src="docs/screenshots/orders.png" alt="Order status" width="19%">
+  <img src="docs/screenshots/savings.png" alt="Savings and leaderboard" width="19%">
+</p>
+<p align="center"><sub>Home · Pod chat with the agent · Community events · Order · Savings</sub></p>
+
 ## How it's built
 
 - `agent/` Python. LangGraph agent, LangChain tools, FastAPI routes, plain-code rules.
